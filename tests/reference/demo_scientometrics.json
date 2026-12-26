@@ -1,0 +1,624 @@
+{
+ "description": "Independent reference values for the bundled demo corpus (data/demo_openalex.json, 600 records), recomputed in Python (NumPy 2, SciPy) from the raw records and not from application output. Tolerance is relative: |app - expected| <= tol * max(1, |expected|).",
+ "dataset": "data/demo_openalex.json",
+ "n": 600,
+ "generated": "2026-12-26",
+ "checks": [
+  {
+   "id": "Annual output n_t",
+   "expected": [
+    49.0,
+    55.0,
+    50.0,
+    56.0,
+    45.0,
+    45.0,
+    47.0,
+    53.0,
+    36.0,
+    36.0,
+    35.0,
+    28.0,
+    19.0,
+    22.0,
+    16.0,
+    8.0
+   ],
+   "tol": 1e-06
+  },
+  {
+   "id": "Cumulative W_t",
+   "expected": [
+    49.0,
+    104.0,
+    154.0,
+    210.0,
+    255.0,
+    300.0,
+    347.0,
+    400.0,
+    436.0,
+    472.0,
+    507.0,
+    535.0,
+    554.0,
+    576.0,
+    592.0,
+    600.0
+   ],
+   "tol": 1e-06
+  },
+  {
+   "id": "RGR = ln W_t - ln W_(t-1)",
+   "expected": [
+    null,
+    0.752570601030746,
+    0.39256170327225703,
+    0.31015492830383895,
+    0.19415601444095731,
+    0.16251892949777513,
+    0.14554230529065837,
+    0.14213976716112242,
+    0.08617769624105254,
+    0.07933674223652076,
+    0.07153201800562847,
+    0.0537557433048228,
+    0.03489793985127765,
+    0.03894297394860757,
+    0.02739897418811399,
+    0.013423020332140823
+   ],
+   "tol": 1e-06
+  },
+  {
+   "id": "Doubling time Dt = 0.693/RGR",
+   "expected": [
+    null,
+    0.9210394076125051,
+    1.765702499204871,
+    2.2348417429656746,
+    3.5700525814549557,
+    4.265024281798721,
+    4.7625134092501895,
+    4.876518334057976,
+    8.043231726932035,
+    8.736773921136272,
+    9.690026926199751,
+    12.894383705745508,
+    19.862123194489044,
+    17.799030486851894,
+    25.298289483430406,
+    51.63868960998556
+   ],
+   "tol": 1e-06
+  },
+  {
+   "id": "AGR (%)",
+   "expected": [
+    null,
+    12.244897959183673,
+    -9.090909090909092,
+    12.0,
+    -19.642857142857142,
+    0.0,
+    4.444444444444445,
+    12.76595744680851,
+    -32.075471698113205,
+    0.0,
+    -2.7777777777777777,
+    -20.0,
+    -32.142857142857146,
+    15.789473684210526,
+    -27.27272727272727,
+    -50.0
+   ],
+   "tol": 1e-06
+  },
+  {
+   "id": "CAGR (%)",
+   "expected": -11.38111928231651,
+   "tol": 1e-06
+  },
+  {
+   "id": "Degree of collaboration DC",
+   "expected": 0.5518394648829431,
+   "tol": 1e-06
+  },
+  {
+   "id": "Collaborative index CI",
+   "expected": 2.230769230769231,
+   "tol": 1e-06
+  },
+  {
+   "id": "Collaborative coefficient CC",
+   "expected": 0.34025443619925233,
+   "tol": 1e-06
+  },
+  {
+   "id": "Modified CC (A = N)",
+   "expected": 0.3408243766283968,
+   "tol": 1e-06
+  },
+  {
+   "id": "DC by year",
+   "expected": [
+    0.4489795918367347,
+    0.5272727272727272,
+    0.3877551020408163,
+    0.5892857142857143,
+    0.6666666666666666,
+    0.5111111111111111,
+    0.46808510638297873,
+    0.6981132075471698,
+    0.5277777777777778,
+    0.5833333333333334,
+    0.6470588235294118,
+    0.6428571428571429,
+    0.5789473684210527,
+    0.6363636363636364,
+    0.4375,
+    0.375
+   ],
+   "tol": 1e-06,
+   "keys": [
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  },
+  {
+   "id": "Lotka exponent n (Pao)",
+   "expected": 2.524108172299871,
+   "tol": 1e-06
+  },
+  {
+   "id": "Lotka constant C",
+   "expected": 0.7505741742475492,
+   "tol": 1e-06
+  },
+  {
+   "id": "KS D max",
+   "expected": 0.11083102305755177,
+   "tol": 1e-06
+  },
+  {
+   "id": "KS critical 1.63/sqrt(N)",
+   "expected": 0.05056847195745235,
+   "tol": 1e-06
+  },
+  {
+   "id": "Bradford sources per zone",
+   "expected": [
+    19.0,
+    108.0,
+    191.0
+   ],
+   "tol": 1e-06
+  },
+  {
+   "id": "Bradford papers per zone",
+   "expected": [
+    188.0,
+    194.0,
+    191.0
+   ],
+   "tol": 1e-06
+  },
+  {
+   "id": "Bradford multiplier k (mean)",
+   "expected": 3.726364522417154,
+   "tol": 1e-06
+  },
+  {
+   "id": "Total citations TC",
+   "expected": 30431.0,
+   "tol": 1e-06
+  },
+  {
+   "id": "CPP",
+   "expected": 50.718333333333334,
+   "tol": 1e-06
+  },
+  {
+   "id": "Median citations",
+   "expected": 18.0,
+   "tol": 1e-06
+  },
+  {
+   "id": "h-index",
+   "expected": 87.0,
+   "tol": 1e-06
+  },
+  {
+   "id": "g-index",
+   "expected": 155.0,
+   "tol": 1e-06
+  },
+  {
+   "id": "i10-index",
+   "expected": 377.0,
+   "tol": 1e-06
+  },
+  {
+   "id": "m-quotient",
+   "expected": 5.4375,
+   "tol": 1e-06
+  },
+  {
+   "id": "Gini coefficient of citations",
+   "expected": 0.7130500147875521,
+   "tol": 1e-06
+  },
+  {
+   "id": "% cited",
+   "expected": 81.66666666666667,
+   "tol": 1e-06
+  },
+  {
+   "id": "Top 10% citation threshold",
+   "expected": 121.0,
+   "tol": 1e-06
+  },
+  {
+   "id": "Author TP (top 20)",
+   "expected": [
+    17.0,
+    8.0,
+    7.0,
+    7.0,
+    7.0,
+    7.0,
+    7.0,
+    6.0,
+    6.0,
+    6.0,
+    6.0,
+    6.0,
+    6.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    4.0,
+    4.0
+   ],
+   "tol": 1e-06,
+   "keys": [
+    "Annemare\u00e9 Lloyd",
+    "Sharon A. Weiner",
+    "Olof Sundin",
+    "Alison Hicks",
+    "Marc Forster",
+    "Anna Marie Johnson",
+    "Andrew Walsh",
+    "Christine Susan Bruce",
+    "Carolyn Caffrey Gardner",
+    "Maggie Clarke",
+    "Tessa Withorn",
+    "Claudene Sproles",
+    "Robert Detmering",
+    "Julian Fraillon",
+    "Heidi Julien",
+    "Jutta Haider",
+    "Noa Aharony",
+    "Jillian Eslami",
+    "John Ainley",
+    "Wolfram Schulz"
+   ]
+  },
+  {
+   "id": "Author h-index (top 20)",
+   "expected": [
+    15.0,
+    4.0,
+    6.0,
+    6.0,
+    4.0,
+    7.0,
+    3.0,
+    6.0,
+    6.0,
+    6.0,
+    6.0,
+    6.0,
+    6.0,
+    5.0,
+    5.0,
+    3.0,
+    5.0,
+    5.0,
+    4.0,
+    4.0
+   ],
+   "tol": 1e-06,
+   "keys": [
+    "Annemare\u00e9 Lloyd",
+    "Sharon A. Weiner",
+    "Olof Sundin",
+    "Alison Hicks",
+    "Marc Forster",
+    "Anna Marie Johnson",
+    "Andrew Walsh",
+    "Christine Susan Bruce",
+    "Carolyn Caffrey Gardner",
+    "Maggie Clarke",
+    "Tessa Withorn",
+    "Claudene Sproles",
+    "Robert Detmering",
+    "Julian Fraillon",
+    "Heidi Julien",
+    "Jutta Haider",
+    "Noa Aharony",
+    "Jillian Eslami",
+    "John Ainley",
+    "Wolfram Schulz"
+   ]
+  },
+  {
+   "id": "Author MNCS (top 20)",
+   "expected": [
+    2.2966363540538213,
+    0.40911809887166417,
+    2.3167289888109805,
+    1.7354609806532122,
+    0.6626841019576964,
+    0.28195466147247705,
+    1.4787225370008323,
+    0.9161116259469368,
+    0.8616478323087984,
+    0.8616478323087984,
+    0.8616478323087984,
+    0.2800563901785856,
+    0.2800563901785856,
+    2.400405268490375,
+    1.4118131892420824,
+    1.40405155999102,
+    1.1182462679568184,
+    0.9323723743462734,
+    2.5005065856129685,
+    2.5005065856129685
+   ],
+   "tol": 1e-06,
+   "keys": [
+    "Annemare\u00e9 Lloyd",
+    "Sharon A. Weiner",
+    "Olof Sundin",
+    "Alison Hicks",
+    "Marc Forster",
+    "Anna Marie Johnson",
+    "Andrew Walsh",
+    "Christine Susan Bruce",
+    "Carolyn Caffrey Gardner",
+    "Maggie Clarke",
+    "Tessa Withorn",
+    "Claudene Sproles",
+    "Robert Detmering",
+    "Julian Fraillon",
+    "Heidi Julien",
+    "Jutta Haider",
+    "Noa Aharony",
+    "Jillian Eslami",
+    "John Ainley",
+    "Wolfram Schulz"
+   ]
+  },
+  {
+   "id": "Author RCI (top 20)",
+   "expected": [
+    2.3509308425811914,
+    0.5175643258519274,
+    2.501208823708906,
+    0.9689367515268735,
+    0.38588469464878394,
+    0.3211011327734406,
+    0.20280071543585723,
+    1.0384147744076764,
+    0.699944135914035,
+    0.699944135914035,
+    0.699944135914035,
+    0.3187539022707108,
+    0.3187539022707108,
+    6.321185633071539,
+    1.928296802602609,
+    1.5260753836548258,
+    1.0962505339949393,
+    0.7295192402484308,
+    7.719102231277316,
+    7.719102231277316
+   ],
+   "tol": 1e-06,
+   "keys": [
+    "Annemare\u00e9 Lloyd",
+    "Sharon A. Weiner",
+    "Olof Sundin",
+    "Alison Hicks",
+    "Marc Forster",
+    "Anna Marie Johnson",
+    "Andrew Walsh",
+    "Christine Susan Bruce",
+    "Carolyn Caffrey Gardner",
+    "Maggie Clarke",
+    "Tessa Withorn",
+    "Claudene Sproles",
+    "Robert Detmering",
+    "Julian Fraillon",
+    "Heidi Julien",
+    "Jutta Haider",
+    "Noa Aharony",
+    "Jillian Eslami",
+    "John Ainley",
+    "Wolfram Schulz"
+   ]
+  },
+  {
+   "id": "Author fractional count (top 20)",
+   "expected": [
+    12.021428571428572,
+    6.833333333333334,
+    3.238095238095238,
+    3.414285714285714,
+    5.5,
+    1.7611111111111108,
+    4.878787878787879,
+    2.962121212121212,
+    0.5042180042180042,
+    0.5042180042180042,
+    0.5042180042180042,
+    1.6499999999999997,
+    1.6499999999999997,
+    1.4333333333333331,
+    1.7,
+    1.7142857142857142,
+    2.5,
+    0.4133089133089133,
+    0.9333333333333333,
+    0.9333333333333333
+   ],
+   "tol": 1e-06,
+   "keys": [
+    "Annemare\u00e9 Lloyd",
+    "Sharon A. Weiner",
+    "Olof Sundin",
+    "Alison Hicks",
+    "Marc Forster",
+    "Anna Marie Johnson",
+    "Andrew Walsh",
+    "Christine Susan Bruce",
+    "Carolyn Caffrey Gardner",
+    "Maggie Clarke",
+    "Tessa Withorn",
+    "Claudene Sproles",
+    "Robert Detmering",
+    "Julian Fraillon",
+    "Heidi Julien",
+    "Jutta Haider",
+    "Noa Aharony",
+    "Jillian Eslami",
+    "John Ainley",
+    "Wolfram Schulz"
+   ]
+  },
+  {
+   "id": "Activity Index (all countries x periods)",
+   "expected": [
+    110.00000000000001,
+    89.36170212765957,
+    92.3076923076923,
+    90.47619047619048,
+    109.4224924012158,
+    109.89010989010988,
+    123.07692307692308,
+    78.55973813420623,
+    71.00591715976331,
+    118.18181818181819,
+    58.027079303675045,
+    167.83216783216784,
+    144.44444444444443,
+    28.36879432624113,
+    153.84615384615384,
+    26.666666666666668,
+    187.23404255319147,
+    123.07692307692307,
+    61.53846153846154,
+    137.47954173486087,
+    142.01183431952663,
+    0.0,
+    196.39934533551556,
+    213.01775147928996,
+    46.15384615384615,
+    157.11947626841246,
+    142.01183431952663,
+    100.0,
+    51.06382978723405,
+    276.9230769230769,
+    80.0,
+    153.19148936170214,
+    0.0,
+    40.0,
+    153.19148936170214,
+    184.6153846153846,
+    100.0,
+    95.74468085106383,
+    115.38461538461537,
+    142.85714285714286,
+    36.474164133738604,
+    131.86813186813185,
+    85.71428571428571,
+    109.4224924012158,
+    131.86813186813185
+   ],
+   "tol": 1e-06,
+   "keys": [
+    "United States",
+    "United Kingdom",
+    "Australia",
+    "Canada",
+    "China",
+    "Nigeria",
+    "Sweden",
+    "Indonesia",
+    "India",
+    "Spain",
+    "Turkey",
+    "South Africa",
+    "Brazil",
+    "Croatia",
+    "Germany"
+   ]
+  },
+  {
+   "id": "Mann-Whitney U (open vs closed)",
+   "expected": 46119.0,
+   "tol": 1e-06
+  },
+  {
+   "id": "Mann-Whitney p (two-sided)",
+   "expected": 0.01752213513751855,
+   "tol": 1e-05
+  },
+  {
+   "id": "Mann-Whitney U (normalised scores)",
+   "expected": 43144.0,
+   "tol": 1e-06
+  },
+  {
+   "id": "Mann-Whitney p (normalised)",
+   "expected": 0.3637792054681509,
+   "tol": 1e-05
+  },
+  {
+   "id": "OA status counts",
+   "expected": [
+    23.0,
+    137.0,
+    38.0,
+    45.0,
+    143.0,
+    214.0
+   ],
+   "tol": 1e-06,
+   "keys": [
+    "gold",
+    "diamond",
+    "hybrid",
+    "bronze",
+    "green",
+    "closed"
+   ]
+  }
+ ]
+}
